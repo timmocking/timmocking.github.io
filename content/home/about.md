@@ -47,4 +47,4 @@ In my research, I use computational methods to uncover meaningful insights from 
 
 
 Before my Postdoc, I did my [PhD](https://research.vu.nl/en/publications/from-signal-to-survival-computational-cytometry-analysis-in-acute/) in the Department of Hematology of the [Amsterdam UMC](https://www.amsterdamumc.org/en).
-In case you would want to learn more about my curriculum, please go see my <a href="files/CV_MOCKING.pdf" target="_blank">CV</a> or check my [LinkedIn profile](https://www.linkedin.com/in/tim-mocking-61b5905b/).
+In case you would want to learn more about my curriculum, please go see my CV or check my [LinkedIn profile](https://www.linkedin.com/in/tim-mocking-61b5905b/).
